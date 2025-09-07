@@ -10,7 +10,7 @@
     ],
     "require": {
         "illuminate/support": ">=5.3",
-        "hubspot/api-client": "^10.0",
+        "hubspot/api-client": "^13.0.1",
         "php": ">=8.0"
     },
     "autoload": {
